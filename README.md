@@ -1,5 +1,7 @@
 # Flatware
 
+> Fork of [briandunn/flatware](https://github.com/briandunn/flatware), only to allow Ruby 4.1. To drop once upstream supports it.
+
 Flatware parallelizes your test suite to significantly reduce test time.
 
 ### Flatware
